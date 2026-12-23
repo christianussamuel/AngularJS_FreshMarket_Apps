@@ -4,6 +4,9 @@ This project using AngularJS and NodeJS to work and implemented to support Mobil
 
 To run this project make sure you have NodeJs and AngularJS installed
 
+Import __Fresh_market.sql__ into MySQL. It holds the tables with sample products and categories, and no users.  
+Copy __backend/.env.example__ to __backend/.env__ and fill in your own database password and JWT secret.
+
 Run the backend from your shell, run it with this command  
 __npm start__  
 ![npm start](https://github.com/christianussamuel/AngularJS_FreshMarket_Apps/blob/master/modern_web2.PNG)

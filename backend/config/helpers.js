@@ -1,3 +1,4 @@
+require('dotenv').config();
 const Mysqli = require('mysqli');
 const jwt = require('jsonwebtoken');
 const bcrypt = require('bcrypt');

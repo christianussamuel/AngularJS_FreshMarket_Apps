@@ -1,0 +1,17 @@
+# Settings and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and builds
+node_modules/
+dist/
+
+# Logs
+*.log
+
+# Editor and system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
